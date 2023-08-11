@@ -96,7 +96,7 @@ How-to guides should consist of a short description and a procedure divided into
 
  ### How-to guide - example
 
-![How-to structure](images/embedded_how_to_guide_contributor_auto_x2_colored.jpg)
+![embedded_how_to_guide_contributor_auto_x2_colored (2)](https://github.com/navipartner/docs/assets/131676743/441bfa48-8a7f-4fc8-8344-ec68550b0210)
 
 ## Explanations
 Explanations are understanding-oriented. They contain descriptions, explanations and illustrations which make it easier for users to understand functionalities and their purpose. Explanations should consist of a short description of the feature, followed by more detailed overview and potentially screenshots. You can also add a conclusion, but make sure that it doesn't include new information.
