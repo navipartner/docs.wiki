@@ -4,18 +4,18 @@ Welcome to the docs wiki!
 # Table of contents
 
 1. [What is technical documentation](https://github.com/navipartner/docs/wiki/Contributor-guide#what-is-technical-documentation)
-2. [Before you start writing...](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=before-you-start-writing%2C-ask-yourself...)
-3. [Rules](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=rules-for-writing-documentation)
-4. [How-to guides](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=how-to-guides-(procedures))
-5. [Explanations](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=explanations)
-6. [Screenshots](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=creating-screenshots)
-7. [In-app tooltips](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=defining-tooltips)
-8. [General recommendations](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=general-recommendations)
+2. [Before you start writing...](https://github.com/navipartner/docs/wiki/Contributor-guide#before-you-start-writing-ask-yourself)
+3. [Rules](https://github.com/navipartner/docs/wiki/Contributor-guide#rules-for-writing-documentation)
+4. [How-to guides](https://github.com/navipartner/docs/wiki/Contributor-guide#how-to-guides-procedures)
+5. [Explanations](https://github.com/navipartner/docs/wiki/Contributor-guide#explanations)
+6. [Screenshots](https://github.com/navipartner/docs/wiki/Contributor-guide#creating-screenshots)
+7. [In-app tooltips](https://github.com/navipartner/docs/wiki/Contributor-guide#defining-tooltips)
+8. [General recommendations](https://github.com/navipartner/docs/wiki/Contributor-guide#general-recommendations)
 
 
 # What is technical documentation?
 
-Technical documentation helps end-users, administrators, colleagues, or technicians use your product, understand your processes, and get unstuck. It needs to be clear, searchable, and useful. In NaviPartner, we aim to write two types of documents - [how-to guides](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=how-to-guides-(procedures)) and [explanations](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=explanations).    
+Technical documentation helps end-users, administrators, colleagues, or technicians use your product, understand your processes, and get unstuck. It needs to be clear, searchable, and useful. In NaviPartner, we aim to write two types of documents - [how-to guides](https://github.com/navipartner/docs/wiki/Contributor-guide#how-to-guides-procedures) and [explanations](https://github.com/navipartner/docs/wiki/Contributor-guide#explanations).    
 
 ## What is the purpose of this guide?
 
