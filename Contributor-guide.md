@@ -33,8 +33,8 @@ Internal documentation deals with back-end information that would be more suitab
 
  ## Before you start writing, ask yourself...
 
-> [!IMPORTANT]
-> It's highly recommended that you first watch [the video](https://documentation.divio.com/) on documentation framework that we used to model our own.
+**IMPORTANT**: It's highly recommended that you first watch [the video](https://documentation.divio.com/) on documentation framework that we used to model our own.
+
 
 - **What do the readers wish to accomplish?**   
   Some users read documentation because they need help in achieving a certain goal, while others need to get acquainted with the product or its individual functionalities. These two groups of people require completely different types of documentation. 
@@ -124,8 +124,7 @@ The screenshot clearly indicates which part of the screen is of interest and whi
 
 It also helps to frame the screenshot with a subtle dark-grey frame and put a smaller, red frame around the button that users need to find.
 
-> [!NOTE]
-> Avoid adding multiple screenshots one after the other. Wherever possible, try to add some text between them.
+**NOTE**: Avoid adding multiple screenshots one after the other. Wherever possible, try to add some text between them.
 
 I use the following tools for capturing and editing screenshots:
 
