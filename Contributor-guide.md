@@ -3,7 +3,7 @@ Welcome to the docs wiki!
 
 # Table of contents
 
-1. [What is technical documentation](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=what-is-technical-documentation%3F)
+1. [What is technical documentation](https://github.com/navipartner/docs/wiki/Contributor-guide#what-is-technical-documentation)
 2. [Before you start writing...](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=before-you-start-writing%2C-ask-yourself...)
 3. [Rules](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=rules-for-writing-documentation)
 4. [How-to guides](https://navipartner.visualstudio.com/_git/NpCore?path=/Documentation/internal/ContributorGuide.md&anchor=how-to-guides-(procedures))
