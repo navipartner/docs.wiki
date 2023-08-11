@@ -117,8 +117,8 @@ Although it's highly recommended to replace screenshots with text in documentati
 A good screenshot should be focused on the point you're trying to illustrate to the target audience.
 It shouldn't be too big - don't distract users with unnecessary information. Screenshots should serve as a quick illustration of the preceding sentence or paragraph, they shouldn't introduce new information. For example, if I want to indicate to users where they can find the option for changing the user language in YouTube, I would use the following screenshot:  
 
+![auto_cost_adjustment_intervals](https://github.com/navipartner/docs/assets/131676743/64157b11-81c3-425c-a73e-1ca24d9c298e)
 
-  ![Good screenshot example](images/screenshot_example.png)  
 
 The screenshot clearly indicates which part of the screen is of interest and which button needs to be clicked to achieve the desired outcome.
 
