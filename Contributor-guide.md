@@ -109,7 +109,7 @@ Explanations are understanding-oriented. They contain descriptions, explanations
   - Don't instruct or provide technical reference.
   - Avoid using numbered lists when there's no chronological order or listed items. 
 
-  ![Explanation structure](images/explanation_picture.png)
+![explanation_picture](https://github.com/navipartner/docs/assets/131676743/9497fbc2-16ec-4609-b08e-b7f6a9b8eebd)
 
 ## Creating screenshots
 Although it's highly recommended to replace screenshots with text in documentation due to future GUI changes, it's also important to have a unified procedure and tools for taking and formatting screenshots.
