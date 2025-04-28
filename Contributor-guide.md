@@ -174,3 +174,11 @@ To ensure that the documentation style is standardized, the following recommenda
    You shouldn't write about things that users can already clearly see in the app.
    - **Repetitive content**  
    There's no need to state the same thing more than once per a topic.
+
+## Documentation and AI
+
+It may be tempting to just copy an entire issue/pull request description into Chat GPT, Deepseek, or other AI tool, and just ask it to write documentation for you. If used properly, AI can make your work much easier, but it's important not to rely solely on it. It's been proven to hallucinate and make up new information, omit some necessary context etc. So, if you use AI, make sure to do the following:
+
+- ALWAYS double-check what it has generated for you. Make sure all information is correct, and that nothing is missing.
+- Write detailed and concise prompts. The clearer the prompt - the better the result you get.
+- Don't always rely on the formatting it provides for you. If you just paste everything it generates in the form it generates it to an article on the help portal, you may disregard the established company tone/voice we use. Remember, AI is a useful tool, but it can't replace your human input (yet).
